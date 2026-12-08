@@ -64,6 +64,6 @@ Ahmed Mohamed Abozeyada
 
 ## 🔗 Project Links
 
-* **Figma UI/UX Design:** [Link][(https://www.figma.com)](https://www.figma.com/board/OVKb4QMv12iZbjeA8nK74w/Untitled?node-id=0-1&t=DTmLaeVuCstrua3t-1)
+* **Figma UI/UX Design:** [Link][[(https://www.figma.com)](https://www.figma.com/board/OVKb4QMv12iZbjeA8nK74w/Untitled?node-id=0-1&t=DTmLaeVuCstrua3t-1)](https://www.figma.com/design/gdsjF5ua68sTQdI8vZsvPw/Rahala---%D8%B1%D8%AD%D8%A7%D9%84%D8%A9?node-id=1039-2&p=f&t=g2mqk5uV2U5ONiEG-0)
 * **GitHub Repository:** [Link](https://github.com)
 * **Demo Video:** [Link](https://www.youtube.com)
